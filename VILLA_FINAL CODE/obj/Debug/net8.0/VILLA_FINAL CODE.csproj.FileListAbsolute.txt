@@ -1,0 +1,14 @@
+C:\Users\ralph\Documents\C SHARP CODES\final project\VILLA_FINAL CODE\VILLA_FINAL CODE\bin\Debug\net8.0\VILLA_FINAL CODE.exe
+C:\Users\ralph\Documents\C SHARP CODES\final project\VILLA_FINAL CODE\VILLA_FINAL CODE\bin\Debug\net8.0\VILLA_FINAL CODE.deps.json
+C:\Users\ralph\Documents\C SHARP CODES\final project\VILLA_FINAL CODE\VILLA_FINAL CODE\bin\Debug\net8.0\VILLA_FINAL CODE.runtimeconfig.json
+C:\Users\ralph\Documents\C SHARP CODES\final project\VILLA_FINAL CODE\VILLA_FINAL CODE\bin\Debug\net8.0\VILLA_FINAL CODE.dll
+C:\Users\ralph\Documents\C SHARP CODES\final project\VILLA_FINAL CODE\VILLA_FINAL CODE\bin\Debug\net8.0\VILLA_FINAL CODE.pdb
+C:\Users\ralph\Documents\C SHARP CODES\final project\VILLA_FINAL CODE\VILLA_FINAL CODE\obj\Debug\net8.0\VILLA_FINAL CODE.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ralph\Documents\C SHARP CODES\final project\VILLA_FINAL CODE\VILLA_FINAL CODE\obj\Debug\net8.0\VILLA_FINAL CODE.AssemblyInfoInputs.cache
+C:\Users\ralph\Documents\C SHARP CODES\final project\VILLA_FINAL CODE\VILLA_FINAL CODE\obj\Debug\net8.0\VILLA_FINAL CODE.AssemblyInfo.cs
+C:\Users\ralph\Documents\C SHARP CODES\final project\VILLA_FINAL CODE\VILLA_FINAL CODE\obj\Debug\net8.0\VILLA_FINAL CODE.csproj.CoreCompileInputs.cache
+C:\Users\ralph\Documents\C SHARP CODES\final project\VILLA_FINAL CODE\VILLA_FINAL CODE\obj\Debug\net8.0\VILLA_FINAL CODE.dll
+C:\Users\ralph\Documents\C SHARP CODES\final project\VILLA_FINAL CODE\VILLA_FINAL CODE\obj\Debug\net8.0\refint\VILLA_FINAL CODE.dll
+C:\Users\ralph\Documents\C SHARP CODES\final project\VILLA_FINAL CODE\VILLA_FINAL CODE\obj\Debug\net8.0\VILLA_FINAL CODE.pdb
+C:\Users\ralph\Documents\C SHARP CODES\final project\VILLA_FINAL CODE\VILLA_FINAL CODE\obj\Debug\net8.0\VILLA_FINAL CODE.genruntimeconfig.cache
+C:\Users\ralph\Documents\C SHARP CODES\final project\VILLA_FINAL CODE\VILLA_FINAL CODE\obj\Debug\net8.0\ref\VILLA_FINAL CODE.dll
